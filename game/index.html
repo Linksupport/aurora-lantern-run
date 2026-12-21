@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aurora Lantern Run</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="c" width="1280" height="800"></canvas>
+
+<div id="hud">
+  <div id="hudTop">
+    <div class="hudBox" id="boxAlt"><span class="lab">ALT</span><span id="alt">0300</span><span class="unit">m</span></div>
+    <div class="hudBox" id="boxSpd"><span class="lab">SPD</span><span id="spd">30</span><span class="unit">kt</span></div>
+    <div class="hudBox" id="boxVs"><span class="lab">VS</span><span id="vs">0.0</span></div>
+    <div id="compass"><span id="hdg">000 N</span><div class="strip" id="compStrip"></div></div>
+    <div class="hudBox"><span class="lab">RINGS</span><span id="rings">0/10</span></div>
+    <div class="hudBox"><span class="lab">SCORE</span><span id="score">0</span></div>
+    <div class="hudBox"><span class="lab">TIME</span><span id="time">0.0</span></div>
+    <button id="muteBtn" title="Mute (M)">&#9834;</button>
+  </div>
+
+  <div id="hudBottom">
+    <div id="throttle"><span class="lab">THR</span><div id="thrBar"><div id="thrFill"></div></div></div>
+    <div id="dirWrap"><div id="dir">&#9650;</div><div id="dist">0m</div></div>
+  </div>
+
+  <div id="instruments">
+    <canvas id="gaugeAH" width="130" height="130"></canvas>
+    <canvas id="gaugeAlt" width="130" height="130"></canvas>
+  </div>
+
+  <canvas id="minimap" width="150" height="150"></canvas>
+  <div id="pauseTag" class="hidden">PAUSED</div>
+</div>
+
+<div id="panel">
+  <h1 id="panelTitle">AURORA LANTERN RUN</h1>
+  <div id="panelBody"></div>
+  <div id="panelReason"></div>
+  <button id="panelBtn">Start</button>
+</div>
+
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
